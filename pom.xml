@@ -10,6 +10,10 @@
     <packaging>pom</packaging>
     <modules>
         <module>cccc-start</module>
+        <module>cccc-controller</module>
+        <module>cccc-application</module>
+        <module>cccc-infrastructure</module>
+        <module>cccc-domain</module>
     </modules>
 
     <properties>
@@ -30,6 +34,19 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
+
+    <!-- Inherited by every module -->
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
 
     <build>
         <pluginManagement>
