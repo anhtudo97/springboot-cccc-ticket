@@ -11,6 +11,19 @@
 
     <artifactId>cccc-application</artifactId>
 
+    <dependencies>
+        <dependency>
+            <groupId>com.alexdou</groupId>
+            <artifactId>cccc-infrastructure</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.alexdou</groupId>
+            <artifactId>cccc-domain</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+
     <properties>
         <maven.compiler.source>23</maven.compiler.source>
         <maven.compiler.target>23</maven.compiler.target>
